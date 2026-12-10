@@ -20,4 +20,4 @@ I build AI workflows with Claude that turn repetitive compliance work into consi
 Human decision on every case · no invented facts · evidence kept separate from customer assertions · every finding sourced · sanctions hits always escalate · SAR confidentiality built in.
 
 ### 🧰 Tools I work with
-Alloy · Middesk · SentiLink · Sardine · Persona · Acuant · LexisNexis · Telesign · Claude
+Alloy · Middesk · SentiLink · Sardine · Persona · Acuant · LexisNexis · Telesign · Experian · Plaid · Claude · ChatGPT
