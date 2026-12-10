@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Rene 👋
 
-<!--
-**ReneIke049/ReneIke049** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Risk and compliance professional with 9+ years in fintech and banking: **KYC/KYB, enhanced due diligence, BSA/AML, fraud operations and card issuance risk**. Certified Fraud Examiner (CFE) candidate.
 
-Here are some ideas to get you started:
+I build AI workflows with Claude that turn repetitive compliance work into consistent, auditable outputs: tasks that take ~30 minutes by hand take ~5, while a person stays in control of every decision.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Featured project
+**[Claude Risk Workflows](https://github.com/ReneIke049/claude-risk-workflows)**: eight Claude skills for risk and compliance teams, each with a worked example using fictional data:
+
+- **Digital Asset EDD → Customer Risk Acceptance memo** for exchanges, OTC desks, VASPs and stablecoin users
+- **KYC Memo QA Review** with a rubric scorecard and coaching feedback for analysts
+- **KYC Periodic Review** comparing then vs. now, activity vs. expected, and prior conditions
+- **Client Compliance Program Review** for customer walkthroughs and gap assessments
+- **KYB Onboarding Review**, **TM Alert Triage**, **Fraud Case Summary + SAR narrative**, **Credit Limit Increase Review**
+
+### 🛡️ How I use AI in compliance
+Human decision on every case · no invented facts · evidence kept separate from customer assertions · every finding sourced · sanctions hits always escalate · SAR confidentiality built in.
+
+### 🧰 Tools I work with
+Alloy · Middesk · SentiLink · Sardine · Persona · Acuant · LexisNexis · Telesign · Claude
