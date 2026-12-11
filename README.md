@@ -16,7 +16,7 @@ I build AI workflows with Claude that turn repetitive compliance work into consi
 
 📄 **[How I built these workflows](https://github.com/ReneIke049/claude-risk-workflows/blob/main/HOW-I-BUILT-THESE.md)**: a one-page overview of the approach, guardrails and testing.
 
-### 🛡️ How I use AI in compliance
+### 🛡️ How I use AI in risk & compliance
 Human decision on every case · no invented facts · evidence kept separate from customer assertions · every finding sourced · sanctions hits always escalate · SAR confidentiality built in.
 
 ### 🧰 Tools I work with
