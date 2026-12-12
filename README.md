@@ -21,7 +21,7 @@ I build AI workflows with Claude that turn repetitive compliance work into consi
 - **TM Alert Triage**, **Fraud Case Summary + SAR narrative**, **Credit Limit Increase Review**
 
 **Payments Risk**
-- **Chargeback & Dispute Response** and **Portfolio Risk Monitoring** for payments platforms, mapped to Visa and Mastercard rules, with a Python metrics script
+- **Chargeback & Dispute Response** and **Merchant Risk Monitoring** for payments platforms, mapped to Visa and Mastercard rules, with a Python metrics script
 
 📄 **[How I built these workflows](https://github.com/ReneIke049/claude-risk-workflows/blob/main/HOW-I-BUILT-THESE.md)**: a one-page overview of the approach, guardrails and testing.
 
