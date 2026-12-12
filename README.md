@@ -7,14 +7,21 @@ I build AI workflows with Claude that turn repetitive compliance work into consi
 ### 🔧 Featured project
 **[Claude Risk Workflows](https://github.com/ReneIke049/claude-risk-workflows)**: thirteen Claude skills for risk and compliance teams, each with a worked example using fictional data:
 
+**KYC, EDD & compliance operations**
 - **Digital Asset EDD → Customer Risk Acceptance memo** for exchanges, OTC desks, VASPs and stablecoin users
+- **KYB Onboarding Review** with playbooks for fintechs, processors, banks, remittance, custodians, Web3 and corporates
 - **KYC Memo QA Review** with a rubric scorecard and coaching feedback for analysts
-- **KYC SLA & Case Volume Management** to keep onboarding, EDD and review queues within SLA
 - **KYC Periodic Review** comparing then vs. now, activity vs. expected, and prior conditions
+- **KYC SLA & Case Volume Management** to keep onboarding, EDD and review queues within SLA
 - **Client Compliance Program Review** for customer walkthroughs and gap assessments
-- **KYB Onboarding Review**, **TM Alert Triage**, **Fraud Case Summary + SAR narrative**, **Credit Limit Increase Review**
+
+**Transaction monitoring**
+- **Account Transaction Review**: SOP-driven alert investigations with a Python activity profile, merchant research and draft SAR narratives
+- **Transaction Deep Dive**: one payment end to end, covering its life cycle, location and card authentication checks
+- **TM Alert Triage**, **Fraud Case Summary + SAR narrative**, **Credit Limit Increase Review**
+
+**Payments risk**
 - **Chargeback & Dispute Response** and **Portfolio Risk Monitoring** for payments platforms, mapped to Visa and Mastercard rules, with a Python metrics script
-- **Account Transaction Review** and **Transaction Deep Dive** for transaction monitoring: SOP-driven alert and single-transaction investigations covering payment life cycles, merchant research, location and card authentication checks
 
 📄 **[How I built these workflows](https://github.com/ReneIke049/claude-risk-workflows/blob/main/HOW-I-BUILT-THESE.md)**: a one-page overview of the approach, guardrails and testing.
 
