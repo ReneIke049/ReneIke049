@@ -5,7 +5,7 @@ Risk and compliance professional with 9+ years in fintech and banking: **KYC/KYB
 I build AI workflows with Claude that turn repetitive compliance work into consistent, auditable outputs, while a person stays in control of every decision. In my own use, tasks like these have dropped from roughly 30 minutes to roughly 5 (an illustrative estimate, not a measured benchmark).
 
 ### 🔧 Featured project
-**[Claude Risk Workflows](https://github.com/ReneIke049/claude-risk-workflows)**: nine Claude skills for risk and compliance teams, each with a worked example using fictional data:
+**[Claude Risk Workflows](https://github.com/ReneIke049/claude-risk-workflows)**: eleven Claude skills for risk and compliance teams, each with a worked example using fictional data:
 
 - **Digital Asset EDD → Customer Risk Acceptance memo** for exchanges, OTC desks, VASPs and stablecoin users
 - **KYC Memo QA Review** with a rubric scorecard and coaching feedback for analysts
@@ -13,6 +13,7 @@ I build AI workflows with Claude that turn repetitive compliance work into consi
 - **KYC Periodic Review** comparing then vs. now, activity vs. expected, and prior conditions
 - **Client Compliance Program Review** for customer walkthroughs and gap assessments
 - **KYB Onboarding Review**, **TM Alert Triage**, **Fraud Case Summary + SAR narrative**, **Credit Limit Increase Review**
+- **Chargeback & Dispute Response** and **Portfolio Risk Monitoring** for payments platforms, mapped to Visa and Mastercard rules, with a Python metrics script
 
 📄 **[How I built these workflows](https://github.com/ReneIke049/claude-risk-workflows/blob/main/HOW-I-BUILT-THESE.md)**: a one-page overview of the approach, guardrails and testing.
 
