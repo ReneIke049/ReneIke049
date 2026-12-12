@@ -2,7 +2,7 @@
 
 Risk and compliance professional with 9+ years in fintech and banking: **KYC/KYB, enhanced due diligence, BSA/AML, fraud operations and card issuance risk**. Currently pursuing a Certified Fraud Examiner (CFE).
 
-I build AI workflows with Claude that turn repetitive compliance work into consistent, auditable outputs, while a person stays in control of every decision. In my own use, tasks like these have dropped from roughly 30 minutes to roughly 5 (an illustrative estimate, not a measured benchmark).
+I build AI workflows with Claude that turn repetitive compliance work into consistent, auditable outputs, while a person stays in control of every decision. In my own use, tasks like these have dropped from lengthy manual work to a quick review.
 
 ### 🔧 Featured project
 **[Claude Risk Workflows](https://github.com/ReneIke049/claude-risk-workflows)**: eleven Claude skills for risk and compliance teams, each with a worked example using fictional data:
