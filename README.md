@@ -5,7 +5,7 @@ Risk and compliance professional with 9+ years in fintech and banking: **KYC/KYB
 I build AI workflows with Claude that turn repetitive risk and compliance work, such as KYC/KYB reviews, transaction monitoring, dispute responses and merchant risk checks, into consistent, auditable outputs, with a person in control of every decision. Work that used to take lengthy manual effort now comes down to a quick review.
 
 ### 🔧 Featured project
-**[Claude Risk Workflows](https://github.com/ReneIke049/claude-risk-workflows)**: thirteen Claude skills for risk and compliance teams, each with a worked example using fictional data:
+**[Claude Risk Workflows](https://github.com/ReneIke049/claude-risk-workflows)**: fourteen Claude skills for risk and compliance teams, each with a worked example using fictional data:
 
 **KYC, EDD & Compliance Operations**
 - **Digital Asset EDD → Customer Risk Acceptance memo** for exchanges, OTC desks, VASPs and stablecoin users
@@ -14,6 +14,7 @@ I build AI workflows with Claude that turn repetitive risk and compliance work, 
 - **KYC Periodic Review** comparing then vs. now, activity vs. expected, and prior conditions
 - **KYC SLA & Case Volume Management** to keep onboarding, EDD and review queues within SLA
 - **Client Compliance Program Review** for customer walkthroughs and gap assessments
+- **Regulatory Change Tracker**: dated, sourced briefings on what changed with a crypto or fintech bank's regulators (state charter, FinCEN, OFAC, Fed, OCC, FDIC, Treasury, SEC/CFTC, FATF) and what it means for onboarding and sanctions screening
 
 **Transaction Monitoring**
 - **Account Transaction Review**: SOP-driven alert investigations with a Python activity profile, merchant research and draft SAR narratives
